@@ -1,0 +1,13 @@
+src/ --> pacote com a lógica de negócio
+__init__.py --> Torna a pasta um pacote Python
+physics.py --> Contém a EDO e o solver( parte matemática do projeto)
+profiles.py --> Define os cenários de carga( Gaming, IDle, Compile)
+app.py --> Interface gráfica com Streamlit 
+
+
+Pacote anaconda (python) 
+Streamlit
+Como rodar o projeto: cd cpu-sim-project
+                      streamlit run src/app.py
+
+Interpretador python 3.12.7
